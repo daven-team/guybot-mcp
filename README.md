@@ -134,7 +134,7 @@ sequenceDiagram
     participant Guy as GuyBot MCP
     participant Discord
 
-    You->>AI: "Make a ticket panel in #support"
+    You->>AI: "Make a ticket panel"
     AI->>Guy: Reads channels, roles and settings
     AI->>Guy: propose_plan
     Guy-->>AI: Link to the plan
