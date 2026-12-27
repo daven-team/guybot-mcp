@@ -1,6 +1,6 @@
 ![GuyBot MCP: set up your Discord server from your AI assistant](assets/banner.png)
 
-[![Release](https://img.shields.io/github/v/release/daven-team/guybot-mcp?color=5865f2&label=release)](CHANGELOG.md)
+[![Release](https://img.shields.io/github/v/release/daven-team/guybot-mcp?sort=semver&color=5865f2&label=release)](CHANGELOG.md)
 [![Validate](https://github.com/daven-team/guybot-mcp/actions/workflows/validate.yml/badge.svg)](https://github.com/daven-team/guybot-mcp/actions/workflows/validate.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-5865f2)](LICENSE)
 [![Discord](https://img.shields.io/badge/discord-join-5865f2?logo=discord&logoColor=white)](https://discord.gg/guybot)
