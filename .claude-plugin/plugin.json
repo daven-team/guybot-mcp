@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "guybot",
+  "displayName": "GuyBot",
+  "version": "0.1.0",
+  "description": "Set up, check and change your Discord server from your AI assistant. Nothing changes until you approve the plan in the GuyBot dashboard.",
+  "author": {
+    "name": "daven-team",
+    "url": "https://github.com/daven-team"
+  },
+  "homepage": "https://guybot.xyz/en/mcp",
+  "repository": "https://github.com/daven-team/guybot-mcp",
+  "license": "MIT",
+  "keywords": [
+    "discord",
+    "discord-bot",
+    "guybot",
+    "mcp",
+    "moderation",
+    "automod",
+    "tickets",
+    "giveaways"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://guybot.xyz/en/mcp",
+  "supportUrl": "https://github.com/daven-team/guybot-mcp/issues",
+  "privacyPolicyUrl": "https://guybot.xyz/en/privacy",
+  "termsOfServiceUrl": "https://guybot.xyz/en/terms"
+}

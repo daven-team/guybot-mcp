@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "guybot",
+  "displayName": "GuyBot",
+  "version": "0.1.0",
+  "description": "Set up, check and change your Discord server from your AI assistant. Nothing changes until you approve the plan in the GuyBot dashboard.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Check my Discord server and list what is set up wrong.",
+    "Create a ticket panel in #support for help, player reports and partnerships.",
+    "Turn on welcome messages with a card in #welcome."
+  ],
+  "author": {
+    "name": "daven-team",
+    "url": "https://github.com/daven-team"
+  },
+  "homepage": "https://guybot.xyz/en/mcp",
+  "repository": "https://github.com/daven-team/guybot-mcp",
+  "license": "MIT",
+  "keywords": [
+    "discord",
+    "discord-bot",
+    "guybot",
+    "mcp",
+    "moderation",
+    "automod",
+    "tickets",
+    "giveaways"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "guybot",
+  "description": "The official GuyBot plugin: a hosted MCP server and a skill for setting up Discord servers.",
+  "owner": {
+    "name": "daven-team",
+    "url": "https://github.com/daven-team"
+  },
+  "plugins": [
+    {
+      "name": "guybot",
+      "source": "./",
+      "description": "Set up, check and change your Discord server from your AI assistant. Nothing changes until you approve the plan in the GuyBot dashboard.",
+      "category": "productivity",
+      "tags": [
+        "discord",
+        "mcp",
+        "moderation",
+        "tickets"
+      ]
+    }
+  ]
+}

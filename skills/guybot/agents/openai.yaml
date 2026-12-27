@@ -1,0 +1,12 @@
+interface:
+  display_name: "GuyBot"
+  short_description: "Set up and check a Discord server"
+  default_prompt: "Use $guybot to check my Discord server and list what is set up wrong."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "guybot"
+      description: "GuyBot MCP server for Discord"
+      transport: "streamable_http"
+      url: "https://guybot.xyz/mcp"

@@ -1,0 +1,27 @@
+name: Connection or tool problem
+description: The assistant does not connect, or a tool does not work as expected.
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Do not paste tokens, server IDs or messages from your members.
+  - type: input
+    id: client
+    attributes:
+      label: Client and version
+      placeholder: Claude Code 2.1.358
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: How did you connect?
+      options: [Plugin or extension, Only the MCP server, I am not sure]
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened, and what did you expect?
+      description: Include the error text if there was one.
+    validations:
+      required: true

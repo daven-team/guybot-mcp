@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions about GuyBot
+    url: https://discord.gg/guybot
+    about: Ask on our Discord server.
+  - name: Report a vulnerability
+    url: https://github.com/daven-team/guybot-mcp/security/advisories/new
+    about: Please report security problems in private.

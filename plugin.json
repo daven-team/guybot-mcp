@@ -1,0 +1,48 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "guybot",
+  "version": "0.1.0",
+  "description": "Set up, check and change your Discord server from your AI assistant. Nothing changes until you approve the plan in the GuyBot dashboard.",
+  "author": {
+    "name": "daven-team",
+    "url": "https://github.com/daven-team"
+  },
+  "homepage": "https://guybot.xyz/en/mcp",
+  "repository": "https://github.com/daven-team/guybot-mcp",
+  "license": "MIT",
+  "keywords": [
+    "discord",
+    "discord-bot",
+    "guybot",
+    "mcp",
+    "moderation",
+    "automod",
+    "tickets",
+    "giveaways"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "GuyBot",
+        "shortDescription": "Set up Discord from a chat",
+        "longDescription": "Connect your assistant to GuyBot, a Discord bot. Ask in plain words, and the assistant reads your current settings and prepares a plan with every change. Nothing changes on your server until you approve the plan in the GuyBot dashboard. You sign in with Discord and choose which servers the assistant can use.",
+        "developerName": "daven-team",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://guybot.xyz/en/mcp",
+        "privacyPolicyURL": "https://guybot.xyz/en/privacy",
+        "termsOfServiceURL": "https://guybot.xyz/en/terms",
+        "defaultPrompt": [
+          "Check my Discord server and list what is set up wrong.",
+          "Create a ticket panel in #support for help, player reports and partnerships.",
+          "Turn on welcome messages with a card in #welcome."
+        ],
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

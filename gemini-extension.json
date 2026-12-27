@@ -1,0 +1,11 @@
+{
+  "name": "guybot",
+  "version": "0.1.0",
+  "description": "Set up, check and change your Discord server from your AI assistant. Nothing changes until you approve the plan in the GuyBot dashboard.",
+  "mcpServers": {
+    "guybot": {
+      "url": "https://guybot.xyz/mcp",
+      "type": "http"
+    }
+  }
+}

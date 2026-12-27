@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "guybot": {
+      "type": "http",
+      "url": "https://guybot.xyz/mcp"
+    }
+  }
+}
