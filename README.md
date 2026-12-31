@@ -121,7 +121,7 @@ agy plugin install https://github.com/daven-team/guybot-mcp
 
 ### Everything else
 
-Devin Desktop (formerly Windsurf), Zed, Cline, Zoo Code, Goose, OpenCode, Kiro, JetBrains, Amp, Factory Droid, Grok, Mistral Vibe, Perplexity, LM Studio, LobeHub and Visual Studio: see [docs/clients.md](docs/clients.md).
+Devin Desktop (formerly Windsurf), Zed, Cline, Zoo Code, Goose, OpenCode, Kiro, JetBrains, Amp, Factory Droid, Grok, Mistral Vibe, Perplexity, LM Studio, LobeHub, Visual Studio and Warp: see [docs/clients.md](docs/clients.md).
 
 Any client that supports **Streamable HTTP** and **OAuth** can connect to `https://guybot.xyz/mcp`.
 

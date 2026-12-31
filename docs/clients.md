@@ -15,7 +15,7 @@ The steps follow each client's own documentation as of December 2026. If one of 
 
 ## Contents
 
-[Amp](#amp) · [Antigravity app and IDE](#antigravity-app-and-ide) · [Cline](#cline) · [Codex and ChatGPT desktop](#codex-ide-extension-and-chatgpt-desktop) · [Cursor plugin](#cursor-plugin) · [Devin and Windsurf](#devin-formerly-windsurf) · [Factory Droid](#factory-droid) · [GitHub Copilot](#github-copilot) · [Goose](#goose) · [Grok](#grok) · [JetBrains](#jetbrains) · [Kiro](#kiro) · [LM Studio](#lm-studio) · [LobeHub](#lobehub) · [Mistral Vibe](#mistral-vibe) · [OpenCode](#opencode) · [Perplexity](#perplexity) · [Visual Studio](#visual-studio) · [Zed](#zed) · [Zoo Code](#zoo-code) · [Another client](#another-client)
+[Amp](#amp) · [Antigravity app and IDE](#antigravity-app-and-ide) · [Cline](#cline) · [Codex and ChatGPT desktop](#codex-ide-extension-and-chatgpt-desktop) · [Cursor plugin](#cursor-plugin) · [Devin and Windsurf](#devin-formerly-windsurf) · [Factory Droid](#factory-droid) · [GitHub Copilot](#github-copilot) · [Goose](#goose) · [Grok](#grok) · [JetBrains](#jetbrains) · [Kiro](#kiro) · [LM Studio](#lm-studio) · [LobeHub](#lobehub) · [Mistral Vibe](#mistral-vibe) · [OpenCode](#opencode) · [Perplexity](#perplexity) · [Visual Studio](#visual-studio) · [Warp](#warp) · [Zed](#zed) · [Zoo Code](#zoo-code) · [Another client](#another-client)
 
 ## Amp
 
@@ -220,6 +220,22 @@ Open **Plugins**, choose **Add custom**, **Add MCP connector**, then **Remote**.
 ## Visual Studio
 
 In Copilot Chat switch to **Agent**, open **Tools**, select **+**, then **Add custom MCP server** if a menu opens. Enter the server ID `guybot`, the type **HTTP/SSE** and the URL, and save. In the file that opens, select **Authentication Required** above the server and sign in. Then turn on the GuyBot tools in the tool picker.
+
+## Warp
+
+Open **Settings**, **Agents**, **MCP servers**, select **+ Add** and paste:
+
+```json
+{
+  "mcpServers": {
+    "guybot": {
+      "url": "https://guybot.xyz/mcp"
+    }
+  }
+}
+```
+
+Save, start the server and sign in on the page it opens. The browser then asks to return to Warp.
 
 ## Zed
 
